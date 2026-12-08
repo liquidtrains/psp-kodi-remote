@@ -1,0 +1,18 @@
+{
+  "schema": "https://chriopter.github.io/pspdx/schema/pspdx-v1.json",
+  "source": "https://github.com/liquidtrains/psp-kodi-remote",
+  "name": "Kodi Remote",
+  "author": "liquidtrains",
+  "license": "MIT",
+  "category": "app",
+  "tags": [
+    "kodi",
+    "remote",
+    "wifi"
+  ],
+  "languages": [
+    "en"
+  ],
+  "installdir": "PSP/GAME/KodiRemote",
+  "summary": "Kodi remote for the PSP, with a bridge server or alone."
+}
